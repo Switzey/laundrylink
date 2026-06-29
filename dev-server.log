@@ -68,3 +68,19 @@
  GET / 500 in 2105ms
  GET /.well-known/appspecific/com.chrome.devtools.json 404 in 4785ms
  GET /styles.css.map 404 in 106ms
+   Reload env: .env.local
+ ✓ Compiled in 60.8s (731 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 4.1s (720 modules)
+ GET / 404 in 4191ms
+ GET /_next/static/webpack/a8baf131ee59cdcf.webpack.hot-update.json 404 in 7150ms
+ GET / 404 in 626ms
+ GET /_next/static/css/app/layout.css?v=1782691092692 404 in 251ms
+ GET /_next/static/chunks/main-app.js?v=1782691092692 404 in 370ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 287ms
+ GET / 200 in 1665ms
+ ✓ Compiled in 109.2s (717 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.1s (720 modules)
+ GET /_next/static/webpack/3e683da7cb0d2af8.webpack.hot-update.json 404 in 2848ms
+ GET / 200 in 577ms
