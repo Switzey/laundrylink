@@ -1,0 +1,70 @@
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 36.2s
+ ○ Compiling / ...
+ ✓ Compiled / in 50.7s (504 modules)
+ GET / 200 in 53957ms
+ GET / 200 in 1122ms
+ HEAD / 200 in 938ms
+ GET / 200 in 492ms
+ GET / 200 in 7514ms
+ ○ Compiling /api/waitlist ...
+ ✓ Compiled /api/waitlist in 61.9s (321 modules)
+ POST /api/waitlist 400 in 15698ms
+ POST /api/waitlist 503 in 68631ms
+ GET / 200 in 2988ms
+ GET / 200 in 2176ms
+ GET / 200 in 3349ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 16.4s (493 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 21062ms
+ GET /styles.css.map 404 in 17733ms
+ GET / 200 in 284ms
+ ✓ Compiled in 5.2s (250 modules)
+ ✓ Compiled in 3.7s (504 modules)
+ GET / 200 in 538ms
+ ✓ Compiled in 5.1s (504 modules)
+ GET / 200 in 2084ms
+ ✓ Compiled in 5.3s (250 modules)
+ GET / 200 in 2636ms
+ HEAD / 200 in 74ms
+ GET / 200 in 2394ms
+ GET / 200 in 132ms
+ ✓ Compiled in 7.4s (504 modules)
+ GET / 200 in 764ms
+ HEAD / 200 in 59ms
+ ✓ Compiled in 6.1s (504 modules)
+ HEAD / 200 in 890ms
+ GET / 200 in 274ms
+ ✓ Compiled in 1427ms (504 modules)
+ GET / 200 in 3083ms
+ ✓ Compiled in 3.6s (504 modules)
+ HEAD / 200 in 423ms
+ ✓ Compiled in 10.2s (490 modules)
+ GET / 200 in 795ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 9.2s (493 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 10584ms
+ GET /styles.css.map 404 in 7962ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 15.9s (720 modules)
+ GET / 500 in 168ms
+ ✓ Compiled in 5.2s (290 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 5.9s (717 modules)
+ GET / 500 in 7319ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 4.8s (720 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 6636ms
+ GET /styles.css.map 404 in 1587ms
+ GET / 500 in 613ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 769ms
+ GET /styles.css.map 404 in 1722ms
+ ✓ Compiled in 16.2s (734 modules)
+ GET / 200 in 179ms
+ GET / 500 in 1202ms
+ GET / 500 in 2105ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 4785ms
+ GET /styles.css.map 404 in 106ms
