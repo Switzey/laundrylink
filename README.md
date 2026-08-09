@@ -1,6 +1,6 @@
 # LaundryLink Awareness Website
 
-A professional one-page landing website for LaundryLink awareness and waitlist collection.
+This is a professional one-page landing website for LaundryLink awareness and waitlist collection.
 
 ## What this site does
 
@@ -55,7 +55,7 @@ SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
 WAITLIST_SOURCE=landing_page
 ```
 
-Important: never expose `SUPABASE_SERVICE_ROLE_KEY` in client-side code. It is only used inside the API route.
+
 
 ## Deployment on Vercel
 
